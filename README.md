@@ -162,7 +162,6 @@ Assets
 Screenshots
 ├── main-menu.png
 ├── gameplay.png
-├── correct-letter.png
 └── success-screen.png
 ```
 
@@ -208,8 +207,8 @@ Due to the **3-day assessment timeframe**, the following planned features were n
 
 - Final animated cat sprite assets
 - Voice-over or speech bubble prompts
-- Multiple gameplay rounds with different target letters
-
+- VFX pop-in
+  
 The scripting and architecture supporting these features have already been implemented and can be extended by replacing the placeholder assets.
 
 ---
